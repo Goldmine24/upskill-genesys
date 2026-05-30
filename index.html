@@ -6,8 +6,8 @@
     <title>Document</title>
 </head>
 <body>
-
-<h2>User Registration Form</h2>
+<audio src="./audio.mp3" controls></audio>
+<h1>User Registration Form</h1>
 <P></P>
 <form action="submit.php" method="POST">
 
@@ -32,7 +32,34 @@
  <input type="radio" name="gender" value="male"> Male
  <input type="radio" name="gender" value="female"> Female
  <br><br>
+ <!-- Checkbox -->
+ <label>Hobbies:</label><br>
+ <input type="checkbox" name="hobby" value="reading"> Reading
+ <input type="checkbox" name="hobby" value="sports"> Sports
+ <input type="checkbox" name="hobby" value="music"> Music
+ <br><br>
 
+
+
+ <!-- Dropdown (select) -->
+ <label>What food do you like?</label> 
+ <select name="food"> 
+ <option>Spaghetti</option> 
+ <option>Rice</option> 
+ </select>
+
+ <br><br>
+
+ <!-- Textarea -->
+ <label>Message:</label><br>
+ <textarea name="message" placeholder="Write your message here..."></textarea>
+
+ <br><br>
+
+ <!-- Submit button -->
+ <button type="submit">Submit</button>
+
+</form>
     
 </body>
-</html
+</html>
